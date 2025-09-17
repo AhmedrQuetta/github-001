@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kababjees</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #000;
+            color: #eee;
+        }
+
+        header {
+            background-color: #ca0a21;
+            color: #fff;
+            padding: 1em 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #50040e;
+            padding: 0.5em;
+            text-align: center;
+        }
+
+        nav a {
+            color: #e9e4e4;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background-image: url('https://imagedelivery.net/EtcVECyqIuOr1FjP12iTCg/62fa048f-45c5-476d-1519-731d46637300/public');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #a30a0a;
+            font-size: 2.5em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        .section {
+            padding: 2em;
+            text-align: center;
+        }
+
+        .menu-item {
+            margin: 1em 0;
+        }
+
+        .card {
+            background-color: orangered;
+            border: 2px solid darkblue;
+            margin: 2em auto;
+            max-width: 600px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .card img {
+            max-width: 100%;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+
+        .card-body {
+            padding: 1em;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1em;
+        }
+
+        .gallery-section {
+            background-color: #111;
+            padding: 2em 1em;
+            color: white;
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5em;
+            justify-content: center;
+        }
+
+        .gallery-card {
+            background-color: #222;
+            border-radius: 10px;
+            padding: 1em;
+            max-width: 250px;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .gallery-card h2 {
+            color: #ffa500;
+            margin: 0.5em 0 0.2em;
+        }
+
+        button {
+            background-color: #ca0a21;
+            color: white;
+            border: none;
+            padding: 0.7em 1.5em;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 1em;
+        }
+
+        button:hover {
+            background-color: #a3081b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>KABABJEES</h1>
+        <p>Authentic & Fresh Meals Every Day</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">
+        Welcome to Kababjees
+    </div>
+
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>We are here to serve the best food all over Pakistan.</p>
+    </section>
+
+    <div class="card">
+        <img src="https://images.deliveryhero.io/image/fd-pk/pk-logos/cx9eu-logo.jpg" alt="Kababjees Logo" />
+        <div class="card-body">
+            <h4>WELCOME TO KABABJEES</h4>
+        </div>
+    </div>
+
+    <section id="menu" class="section">
+        <h2>Our Menu</h2>
+        <div class="menu-item"><strong>Fried Chicken</strong> - 1500 rupees</div>
+        <div class="menu-item"><strong>Tikka Delight Pizza</strong> - 1200 rupees</div>
+        <div class="menu-item"><strong>Zinger Burger</strong> - 2800 rupees</div>
+        <div class="menu-item"><strong>Fresh Salad</strong> - 50 rupees</div>
+    </section>
+
+    <section class="gallery-section">
+        <h2>Biryani Specials</h2>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="https://www.vouch365.com/blog/wp-content/uploads/2023/11/best-biryani-in-islamabad.jpg"
+                    alt="Biryani" />
+                <h2>Nihari</h2>
+                <p>Richly spiced, slow-cooked delicacy served hot and fresh.</p>
+            </div>
+            <div class="gallery-card">
+                <img src="https://i.ytimg.com/vi/pAjrCHKo6aY/maxresdefault.jpg" alt="Dal Makhani" />
+                <h2>Dal Makhani</h2>
+                <p>Creamy lentils cooked with spices in traditional style.</p>
+            </div>
+            <div class="gallery-card">
+                <img src="https://img.taste.com.au/-9N8RwWn/w1200-h1200-cfill-q80/taste/2025/03/dal-makhani-indian-butter-lentils-2-208408-1.jpg"
+                    alt="Kheer" />
+                <h2>Kheer</h2>
+                <p>Sweet rice pudding flavored with cardamom and saffron.</p>
+            </div>
+            <div class="gallery-card">
+                <img src="https://i.ytimg.com/vi/0Z7ot6hQVQU/maxresdefault.jpg" alt="Special Dish" />
+                <h2>Chef's Special</h2>
+                <p>A signature dish with bold flavors and aromatic spices.</p>
+            </div>
+        </div>
+        <center>
+            <button type="submit">Submit</button>
+        </center>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: contact@kababjees.com</p>
+        <p>Phone: (92) 456-7890</p>
+        <p>Address: 123 Food Street, Quetta City</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Kababjees. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
